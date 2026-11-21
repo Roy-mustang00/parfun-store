@@ -1,5 +1,4 @@
 <!doctype html>
-<!-- PAR'FUN catalogue 2026-11-17: 70 real perfumes (72-list, 2 duplicates share one image). Prices 100/150 DH are PLACEHOLDERS — owner must supply real prices. Previous 26 imaginary products + LE PRESTIGE removed; original file kept at ~/workspace/parfun-site/index.html -->
 <html lang="fr">
 <head>
 <meta charset="utf-8">
@@ -38,7 +37,7 @@ repeating-linear-gradient(8deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px),
 linear-gradient(180deg,#3b1014 0%,#3b1014 38%,#6b5645 38%,#5a4739 100%)}
 .hero::before{content:"PF";position:absolute;left:12%;bottom:-120px;width:420px;height:420px;border:14px solid rgba(212,175,55,.16);border-radius:50%;display:grid;place-items:center;font:600 190px 'Montserrat',serif;color:rgba(212,175,55,.16)}
 .hero>*{position:relative}
-.hero h1{margin:40px 0 18px;font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(64px,11vw,128px);line-height:1.45;padding-top:.15em;background:linear-gradient(#fff1b3,#d4af37 55%,#9a7a1c);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 10px rgba(0,0,0,.6))}
+.hero h1{margin:40px 0 18px;font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(64px,11vw,128px);line-height:1.1;background:linear-gradient(#fff1b3,#d4af37 55%,#9a7a1c);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 10px rgba(0,0,0,.6))}
 .sub{font-family:'Cairo',sans-serif;font-weight:600;font-size:clamp(22px,3vw,32px);background:rgba(40,25,25,.85);border:1px solid rgba(255,255,255,.1);border-radius:40px;padding:10px 48px;margin-bottom:44px}
 .search{width:min(672px,100%);display:flex;align-items:center;background:var(--pill);border:1px solid rgba(255,255,255,.12);border-radius:44px;padding:0 24px;margin-bottom:40px}
 .search input{flex:1;background:none;border:0;color:var(--text);font:inherit;font-size:18px;min-height:72px;text-align:center}
@@ -99,7 +98,7 @@ footer{padding:48px 5vw;color:var(--muted);text-align:center;font-size:14px;bord
 
 <div class="navwrap"><div class="nav">
 <svg width="44" height="44" viewBox="0 0 44 44" role="img" aria-label="Par’Fun"><circle cx="22" cy="17" r="11" fill="none" stroke="#e2dc84"/><text x="22" y="22" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="300" font-size="14" fill="#e2dc84">PF</text><text x="22" y="40" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="9" fill="#e2dc84">Par’Fun</text></svg>
-<nav aria-label="Catégories"><a href="#creed">CREED</a><a href="#parfums-de-marly">MARLY</a><a href="#maison-francis-kurkdjian">MFK</a><a href="#initio">INITIO</a><a href="#xerjoff">XERJOFF</a><a href="#tom-ford">TOM FORD</a><a href="#roja">ROJA</a><a href="#sospiro">SOSPIRO</a></nav>
+<nav aria-label="Catégories"><a href="#hommes">HOMMES</a><a href="#femmes">FEMMES</a><a href="#niche">NICHE</a><a href="#packs">PACKS</a><a href="#fun">COLLECTION FUN</a></nav>
 <button class="cart" id="open" aria-label="Ouvrir le panier"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M6 8h12l1 13H5zM9 8a3 3 0 0 1 6 0" stroke="#fff" stroke-width="1.5"/></svg><span class="badge" id="count">0</span></button>
 </div></div>
 
@@ -108,991 +107,1987 @@ footer{padding:48px 5vw;color:var(--muted);text-align:center;font-size:14px;bord
 <h1 lang="ar">أنت اختار</h1>
 <div class="sub" lang="ar">والجودة علينا</div>
 <form class="search" role="search" onsubmit="return false"><input id="q" class="" type="search" placeholder="Rechercher un parfum…" aria-label="Rechercher un parfum"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="#b9aea2" stroke-width="2.4"/><path d="M15 15l6 6" stroke="#b9aea2" stroke-width="2.4" stroke-linecap="round"/></svg></form>
-<div class="pills"><a class="pill" href="#creed">CREED</a><a class="pill" href="#parfums-de-marly">MARLY</a><a class="pill" href="#maison-francis-kurkdjian">MFK</a><a class="pill" href="#initio">INITIO</a><a class="pill" href="#xerjoff">XERJOFF</a><a class="pill" href="#tom-ford">TOM FORD</a><a class="pill" href="#roja">ROJA</a><a class="pill" href="#sospiro">SOSPIRO</a></div>
+<div class="pills"><a class="pill" href="#hommes">HOMME</a><a class="pill" href="#femmes">FEMME</a><a class="pill" href="#niche">NICHE</a><a class="pill" href="#packs">PACKS</a><a class="pill" href="#fun">COLLECTION FUN</a></div>
 </section>
 
-<!-- CREED -->
-<section class="sec" id="creed">
+<!-- HOMMES -->
+<section class="sec" id="hommes">
 <div class="sec-header">
-  <h2>CREED</h2>
+  <h2>HOMMES</h2>
 </div>
-<div class="grid" id="grid-creed">
+<div class="grid" id="grid-hommes">
+<article class="card" data-name="parfun le prestige">
+  <div class="bottle">
+    <img src="https://i.postimg.cc/9MhfpGDV/Whats-App-Image-2026-10-25-at-12-13-16.jpg" alt="Par'Fun LE PRESTIGE">
+  </div>
+  <h3>Par'Fun LE PRESTIGE</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="50">50 ml — 100 DH</option>
+    <option value="100">100 ml — 180 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Par\'Fun LE PRESTIGE', {50:100,100:180})">Ajouter au panier</button>
+</article>
+</div>
+<p class="none" id="none">Aucun parfum trouvé. Essayez un autre nom.</p>
+</section>
+
+<!-- FEMMES -->
+<section class="sec" id="femmes">
+<div class="sec-header">
+  <h2>FEMMES</h2>
+</div>
+<div class="grid" id="grid-femmes"></div>
+</section>
+
+<!-- NICHE -->
+<section class="sec" id="niche">
+<div class="sec-header">
+  <h2>NICHE</h2>
+</div>
+<div class="grid" id="grid-niche">
 <article class="card" data-name="creed-aventus">
   <div class="bottle">
     <img src="p01-creed-aventus.webp" alt="Creed Aventus" loading="lazy">
   </div>
   <h3>Creed Aventus</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Creed</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Creed Aventus', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Creed Aventus', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="creed-absolu-aventus">
   <div class="bottle">
     <img src="p02-creed-absolu-aventus.webp" alt="Creed Absolu Aventus" loading="lazy">
   </div>
   <h3>Creed Absolu Aventus</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Creed</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Creed Absolu Aventus', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Creed Absolu Aventus', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="creed-silver-mountain-water">
   <div class="bottle">
     <img src="p03-creed-silver-mountain-water.webp" alt="Creed Silver Mountain Water" loading="lazy">
   </div>
   <h3>Creed Silver Mountain Water</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Creed</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Creed Silver Mountain Water', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Creed Silver Mountain Water', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="creed-virgin-island-water">
   <div class="bottle">
     <img src="p04-creed-virgin-island-water.webp" alt="Creed Virgin Island Water" loading="lazy">
   </div>
   <h3>Creed Virgin Island Water</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Creed</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Creed Virgin Island Water', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Creed Virgin Island Water', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="creed-centaurus">
   <div class="bottle">
     <img src="p05-creed-centaurus.webp" alt="Creed Centaurus" loading="lazy">
   </div>
   <h3>Creed Centaurus</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Creed</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Creed Centaurus', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Creed Centaurus', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="creed-oud-zarian">
   <div class="bottle">
     <img src="p06-creed-oud-zarian.webp" alt="Creed Oud Zarian" loading="lazy">
   </div>
   <h3>Creed Oud Zarian</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Creed</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Creed Oud Zarian', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Creed Oud Zarian', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="creed-himalaya">
   <div class="bottle">
     <img src="p07-creed-himalaya.webp" alt="Creed Himalaya" loading="lazy">
   </div>
   <h3>Creed Himalaya</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Creed</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Creed Himalaya', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Creed Himalaya', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="creed-millesime-imperial">
   <div class="bottle">
     <img src="p08-creed-millesime-imperial.webp" alt="Creed Millésime Impérial" loading="lazy">
   </div>
   <h3>Creed Millésime Impérial</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Creed</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Creed Millésime Impérial', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Creed Millésime Impérial', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="creed-green-irish-tweed">
   <div class="bottle">
     <img src="p09-creed-green-irish-tweed.webp" alt="Creed Green Irish Tweed" loading="lazy">
   </div>
   <h3>Creed Green Irish Tweed</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Creed</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Creed Green Irish Tweed', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Creed Green Irish Tweed', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
-</div>
-</section>
-
-<!-- PARFUMS DE MARLY -->
-<section class="sec" id="parfums-de-marly">
-<div class="sec-header">
-  <h2>PARFUMS DE MARLY</h2>
-</div>
-<div class="grid" id="grid-parfums-de-marly">
 <article class="card" data-name="parfums-de-marly-layton">
   <div class="bottle">
     <img src="p10-parfums-de-marly-layton.webp" alt="Parfums de Marly Layton" loading="lazy">
   </div>
   <h3>Parfums de Marly Layton</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Layton', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Layton', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-greenly">
   <div class="bottle">
     <img src="p11-parfums-de-marly-greenly.webp" alt="Parfums de Marly Greenly" loading="lazy">
   </div>
   <h3>Parfums de Marly Greenly</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Greenly', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Greenly', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-percival">
   <div class="bottle">
     <img src="p12-parfums-de-marly-percival.webp" alt="Parfums de Marly Percival" loading="lazy">
   </div>
   <h3>Parfums de Marly Percival</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Percival', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Percival', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-pegasus">
   <div class="bottle">
     <img src="p13-parfums-de-marly-pegasus.webp" alt="Parfums de Marly Pegasus" loading="lazy">
   </div>
   <h3>Parfums de Marly Pegasus</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Pegasus', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Pegasus', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-sedley">
   <div class="bottle">
     <img src="p14-parfums-de-marly-sedley.webp" alt="Parfums de Marly Sedley" loading="lazy">
   </div>
   <h3>Parfums de Marly Sedley</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Sedley', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Sedley', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-althair">
   <div class="bottle">
     <img src="p15-parfums-de-marly-althair.webp" alt="Parfums de Marly Althaïr" loading="lazy">
   </div>
   <h3>Parfums de Marly Althaïr</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Althaïr', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Althaïr', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-castley">
   <div class="bottle">
     <img src="p16-parfums-de-marly-castley.webp" alt="Parfums de Marly Castley" loading="lazy">
   </div>
   <h3>Parfums de Marly Castley</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Castley', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Castley', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-cassili">
   <div class="bottle">
     <img src="p17-parfums-de-marly-cassili.webp" alt="Parfums de Marly Cassili" loading="lazy">
   </div>
   <h3>Parfums de Marly Cassili</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Cassili', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Cassili', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-kalan">
   <div class="bottle">
     <img src="p18-parfums-de-marly-kalan.webp" alt="Parfums de Marly Kalan" loading="lazy">
   </div>
   <h3>Parfums de Marly Kalan</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Kalan', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Kalan', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-carlisle">
   <div class="bottle">
     <img src="p19-parfums-de-marly-carlisle.webp" alt="Parfums de Marly Carlisle" loading="lazy">
   </div>
   <h3>Parfums de Marly Carlisle</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Carlisle', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Carlisle', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-haltane">
   <div class="bottle">
     <img src="p20-parfums-de-marly-haltane.webp" alt="Parfums de Marly Haltane" loading="lazy">
   </div>
   <h3>Parfums de Marly Haltane</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Haltane', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Haltane', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-herod">
   <div class="bottle">
     <img src="p21-parfums-de-marly-herod.webp" alt="Parfums de Marly Herod" loading="lazy">
   </div>
   <h3>Parfums de Marly Herod</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Herod', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Herod', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-carios">
   <div class="bottle">
     <img src="p22-parfums-de-marly-carios.webp" alt="Parfums de Marly Carios" loading="lazy">
   </div>
   <h3>Parfums de Marly Carios</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Carios', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Carios', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-eragon">
   <div class="bottle">
     <img src="p23-parfums-de-marly-eragon.webp" alt="Parfums de Marly Eragon" loading="lazy">
   </div>
   <h3>Parfums de Marly Eragon</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Eragon', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Eragon', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="parfums-de-marly-valero">
   <div class="bottle">
     <img src="p24-parfums-de-marly-valero.webp" alt="Parfums de Marly Valero" loading="lazy">
   </div>
   <h3>Parfums de Marly Valero</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Parfums de Marly</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Valero', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Parfums de Marly Valero', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
-</div>
-</section>
-
-<!-- MAISON FRANCIS KURKDJIAN -->
-<section class="sec" id="maison-francis-kurkdjian">
-<div class="sec-header">
-  <h2>MAISON FRANCIS KURKDJIAN</h2>
-</div>
-<div class="grid" id="grid-maison-francis-kurkdjian">
 <article class="card" data-name="maison-francis-kurkdjian-grand-soir">
   <div class="bottle">
     <img src="p25-maison-francis-kurkdjian-grand-soir.webp" alt="Maison Francis Kurkdjian Grand Soir" loading="lazy">
   </div>
   <h3>Maison Francis Kurkdjian Grand Soir</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Maison Francis Kurkdjian</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Maison Francis Kurkdjian Grand Soir', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Maison Francis Kurkdjian Grand Soir', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="maison-francis-kurkdjian-baccarat-rouge-540">
   <div class="bottle">
     <img src="p26-maison-francis-kurkdjian-baccarat-rouge-540.webp" alt="Maison Francis Kurkdjian Baccarat Rouge 540" loading="lazy">
   </div>
   <h3>Maison Francis Kurkdjian Baccarat Rouge 540</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Maison Francis Kurkdjian</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Maison Francis Kurkdjian Baccarat Rouge 540', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Maison Francis Kurkdjian Baccarat Rouge 540', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="maison-francis-kurkdjian-oud-satin-mood">
   <div class="bottle">
     <img src="p27-maison-francis-kurkdjian-oud-satin-mood.webp" alt="Maison Francis Kurkdjian Oud Satin Mood" loading="lazy">
   </div>
   <h3>Maison Francis Kurkdjian Oud Satin Mood</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Maison Francis Kurkdjian</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Maison Francis Kurkdjian Oud Satin Mood', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Maison Francis Kurkdjian Oud Satin Mood', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="maison-francis-kurkdjian-724">
   <div class="bottle">
     <img src="p28-maison-francis-kurkdjian-724.webp" alt="Maison Francis Kurkdjian 724" loading="lazy">
   </div>
   <h3>Maison Francis Kurkdjian 724</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Maison Francis Kurkdjian</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Maison Francis Kurkdjian 724', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Maison Francis Kurkdjian 724', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
-</div>
-</section>
-
-<!-- INITIO -->
-<section class="sec" id="initio">
-<div class="sec-header">
-  <h2>INITIO</h2>
-</div>
-<div class="grid" id="grid-initio">
 <article class="card" data-name="initio-paragon">
   <div class="bottle">
     <img src="p29-initio-paragon.webp" alt="Initio Paragon" loading="lazy">
   </div>
   <h3>Initio Paragon</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Initio</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Initio Paragon', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Initio Paragon', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="initio-narcotic-delight">
   <div class="bottle">
     <img src="p30-initio-narcotic-delight.webp" alt="Initio Narcotic Delight" loading="lazy">
   </div>
   <h3>Initio Narcotic Delight</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Initio</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Initio Narcotic Delight', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Initio Narcotic Delight', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="initio-side-effect">
   <div class="bottle">
     <img src="p31-initio-side-effect.webp" alt="Initio Side Effect" loading="lazy">
   </div>
   <h3>Initio Side Effect</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Initio</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Initio Side Effect', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Initio Side Effect', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="initio-psychedelic-love">
   <div class="bottle">
     <img src="p32-initio-psychedelic-love.webp" alt="Initio Psychedelic Love" loading="lazy">
   </div>
   <h3>Initio Psychedelic Love</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Initio</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Initio Psychedelic Love', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Initio Psychedelic Love', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="initio-oud-for-greatness">
   <div class="bottle">
     <img src="p33-initio-oud-for-greatness.webp" alt="Initio Oud for Greatness" loading="lazy">
   </div>
   <h3>Initio Oud for Greatness</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Initio</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Initio Oud for Greatness', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Initio Oud for Greatness', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="initio-absolute-aphrodisiac">
   <div class="bottle">
     <img src="p34-initio-absolute-aphrodisiac.webp" alt="Initio Absolute Aphrodisiac" loading="lazy">
   </div>
   <h3>Initio Absolute Aphrodisiac</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Initio</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Initio Absolute Aphrodisiac', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Initio Absolute Aphrodisiac', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
-</div>
-</section>
-
-<!-- XERJOFF -->
-<section class="sec" id="xerjoff">
-<div class="sec-header">
-  <h2>XERJOFF</h2>
-</div>
-<div class="grid" id="grid-xerjoff">
 <article class="card" data-name="xerjoff-torino-21">
   <div class="bottle">
     <img src="p35-xerjoff-torino-21.webp" alt="Xerjoff Torino 21" loading="lazy">
   </div>
   <h3>Xerjoff Torino 21</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Torino 21', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Torino 21', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-torino-22">
   <div class="bottle">
     <img src="p36-xerjoff-torino-22.webp" alt="Xerjoff Torino 22" loading="lazy">
   </div>
   <h3>Xerjoff Torino 22</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Torino 22', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Torino 22', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-torino-23">
   <div class="bottle">
     <img src="p37-xerjoff-torino-23.webp" alt="Xerjoff Torino 23" loading="lazy">
   </div>
   <h3>Xerjoff Torino 23</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Torino 23', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Torino 23', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-torino-24">
   <div class="bottle">
     <img src="p38-xerjoff-torino-24.webp" alt="Xerjoff Torino 24" loading="lazy">
   </div>
   <h3>Xerjoff Torino 24</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Torino 24', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Torino 24', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-naxos">
   <div class="bottle">
     <img src="p39-xerjoff-naxos.webp" alt="Xerjoff Naxos" loading="lazy">
   </div>
   <h3>Xerjoff Naxos</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Naxos', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Naxos', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-40-knots">
   <div class="bottle">
     <img src="p40-xerjoff-40-knots.webp" alt="Xerjoff 40 Knots" loading="lazy">
   </div>
   <h3>Xerjoff 40 Knots</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff 40 Knots', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff 40 Knots', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-alexandria-ii">
   <div class="bottle">
     <img src="p41-xerjoff-alexandria-ii.webp" alt="Xerjoff Alexandria II" loading="lazy">
   </div>
   <h3>Xerjoff Alexandria II</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Alexandria II', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Alexandria II', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-white-on-white">
   <div class="bottle">
     <img src="p42-xerjoff-white-on-white.webp" alt="Xerjoff White on White" loading="lazy">
   </div>
   <h3>Xerjoff White on White</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff White on White', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff White on White', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-erba-pura">
   <div class="bottle">
     <img src="p43-xerjoff-erba-pura.webp" alt="Xerjoff Erba Pura" loading="lazy">
   </div>
   <h3>Xerjoff Erba Pura</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Erba Pura', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Erba Pura', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-erba-gold">
   <div class="bottle">
     <img src="p44-xerjoff-erba-gold.webp" alt="Xerjoff Erba Gold" loading="lazy">
   </div>
   <h3>Xerjoff Erba Gold</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Erba Gold', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Erba Gold', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-renaissance">
   <div class="bottle">
     <img src="p45-xerjoff-renaissance.webp" alt="Xerjoff Renaissance" loading="lazy">
   </div>
   <h3>Xerjoff Renaissance</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Renaissance', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Renaissance', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-more-than-words">
   <div class="bottle">
     <img src="p46-xerjoff-more-than-words.webp" alt="Xerjoff More Than Words" loading="lazy">
   </div>
   <h3>Xerjoff More Than Words</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff More Than Words', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff More Than Words', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-duran-duran-orange-neorio">
   <div class="bottle">
     <img src="p47-xerjoff-duran-duran-orange-neorio.webp" alt="Xerjoff Duran Duran Orange Neorio" loading="lazy">
   </div>
   <h3>Xerjoff Duran Duran Orange Neorio</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Duran Duran Orange Neorio', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Duran Duran Orange Neorio', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-mefisto">
   <div class="bottle">
     <img src="p48-xerjoff-mefisto.webp" alt="Xerjoff Mefisto" loading="lazy">
   </div>
   <h3>Xerjoff Mefisto</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Mefisto', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Mefisto', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-golden-moka">
   <div class="bottle">
     <img src="p49-xerjoff-golden-moka.webp" alt="Xerjoff Golden Moka" loading="lazy">
   </div>
   <h3>Xerjoff Golden Moka</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Golden Moka', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Golden Moka', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="xerjoff-richwood">
   <div class="bottle">
     <img src="p50-xerjoff-richwood.webp" alt="Xerjoff Richwood" loading="lazy">
   </div>
   <h3>Xerjoff Richwood</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Xerjoff</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Richwood', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Xerjoff Richwood', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
-</div>
-</section>
-
-<!-- TOM FORD -->
-<section class="sec" id="tom-ford">
-<div class="sec-header">
-  <h2>TOM FORD</h2>
-</div>
-<div class="grid" id="grid-tom-ford">
 <article class="card" data-name="tom-ford-soleil-blanc">
   <div class="bottle">
     <img src="p51-tom-ford-soleil-blanc.webp" alt="Tom Ford Soleil Blanc" loading="lazy">
   </div>
   <h3>Tom Ford Soleil Blanc</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Soleil Blanc', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Soleil Blanc', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-bitter-peach">
   <div class="bottle">
     <img src="p52-tom-ford-bitter-peach.webp" alt="Tom Ford Bitter Peach" loading="lazy">
   </div>
   <h3>Tom Ford Bitter Peach</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Bitter Peach', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Bitter Peach', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-oud-minerale">
   <div class="bottle">
     <img src="p53-tom-ford-oud-minerale.webp" alt="Tom Ford Oud Minérale" loading="lazy">
   </div>
   <h3>Tom Ford Oud Minérale</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Oud Minérale', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Oud Minérale', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-vanilla-sex">
   <div class="bottle">
     <img src="p54-tom-ford-vanilla-sex.webp" alt="Tom Ford Vanilla Sex" loading="lazy">
   </div>
   <h3>Tom Ford Vanilla Sex</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Vanilla Sex', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Vanilla Sex', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-ombre-leather">
   <div class="bottle">
     <img src="p55-tom-ford-ombre-leather.webp" alt="Tom Ford Ombre Leather" loading="lazy">
   </div>
   <h3>Tom Ford Ombre Leather</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Ombre Leather', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Ombre Leather', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-oud-wood">
   <div class="bottle">
     <img src="p56-tom-ford-oud-wood.webp" alt="Tom Ford Oud Wood" loading="lazy">
   </div>
   <h3>Tom Ford Oud Wood</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Oud Wood', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Oud Wood', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-black-orchid">
   <div class="bottle">
     <img src="p57-tom-ford-black-orchid.webp" alt="Tom Ford Black Orchid" loading="lazy">
   </div>
   <h3>Tom Ford Black Orchid</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Black Orchid', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Black Orchid', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-ebene-fume">
   <div class="bottle">
     <img src="p58-tom-ford-ebene-fume.webp" alt="Tom Ford Ébène Fumé" loading="lazy">
   </div>
   <h3>Tom Ford Ébène Fumé</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Ébène Fumé', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Ébène Fumé', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-noir-extreme">
   <div class="bottle">
     <img src="p59-tom-ford-noir-extreme.webp" alt="Tom Ford Noir Extrême" loading="lazy">
   </div>
   <h3>Tom Ford Noir Extrême</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Noir Extrême', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Noir Extrême', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-grey-vetiver">
   <div class="bottle">
     <img src="p60-tom-ford-grey-vetiver.webp" alt="Tom Ford Grey Vetiver" loading="lazy">
   </div>
   <h3>Tom Ford Grey Vetiver</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Grey Vetiver', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Grey Vetiver', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-tobacco-vanille">
   <div class="bottle">
     <img src="p61-tom-ford-tobacco-vanille.webp" alt="Tom Ford Tobacco Vanille" loading="lazy">
   </div>
   <h3>Tom Ford Tobacco Vanille</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Tobacco Vanille', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Tobacco Vanille', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-bois-marocain">
   <div class="bottle">
     <img src="p62-tom-ford-bois-marocain.webp" alt="Tom Ford Bois Marocain" loading="lazy">
   </div>
   <h3>Tom Ford Bois Marocain</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Bois Marocain', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Bois Marocain', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="tom-ford-neroli-portofino">
   <div class="bottle">
     <img src="p63-tom-ford-neroli-portofino.webp" alt="Tom Ford Neroli Portofino" loading="lazy">
   </div>
   <h3>Tom Ford Neroli Portofino</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Tom Ford</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Neroli Portofino', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Tom Ford Neroli Portofino', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
-</div>
-</section>
-
-<!-- ROJA -->
-<section class="sec" id="roja">
-<div class="sec-header">
-  <h2>ROJA</h2>
-</div>
-<div class="grid" id="grid-roja">
 <article class="card" data-name="roja-elysium">
   <div class="bottle">
     <img src="p64-roja-elysium.webp" alt="Roja Elysium" loading="lazy">
   </div>
   <h3>Roja Elysium</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Roja</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Roja Elysium', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Roja Elysium', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="roja-oceania">
   <div class="bottle">
     <img src="p65-roja-oceania.webp" alt="Roja Oceania" loading="lazy">
   </div>
   <h3>Roja Oceania</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Roja</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Roja Oceania', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Roja Oceania', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="roja-apex">
   <div class="bottle">
     <img src="p66-roja-apex.webp" alt="Roja Apex" loading="lazy">
   </div>
   <h3>Roja Apex</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Roja</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Roja Apex', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Roja Apex', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="roja-oligarch">
   <div class="bottle">
     <img src="p67-roja-oligarch.webp" alt="Roja Oligarch" loading="lazy">
   </div>
   <h3>Roja Oligarch</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Roja</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Roja Oligarch', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Roja Oligarch', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
-</div>
-</section>
-
-<!-- SOSPIRO -->
-<section class="sec" id="sospiro">
-<div class="sec-header">
-  <h2>SOSPIRO</h2>
-</div>
-<div class="grid" id="grid-sospiro">
 <article class="card" data-name="sospiro-lost-in-paris">
   <div class="bottle">
     <img src="p68-sospiro-lost-in-paris.webp" alt="Sospiro Lost in Paris" loading="lazy">
   </div>
   <h3>Sospiro Lost in Paris</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Sospiro</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Sospiro Lost in Paris', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Sospiro Lost in Paris', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="sospiro-vibrato">
   <div class="bottle">
     <img src="p69-sospiro-vibrato.webp" alt="Sospiro Vibrato" loading="lazy">
   </div>
   <h3>Sospiro Vibrato</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Sospiro</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Sospiro Vibrato', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Sospiro Vibrato', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 <article class="card" data-name="sospiro-il-padrino">
   <div class="bottle">
     <img src="p70-sospiro-il-padrino.webp" alt="Sospiro Il Padrino" loading="lazy">
   </div>
   <h3>Sospiro Il Padrino</h3>
-  <p style="margin:0;color:var(--muted);font-size:14px">Sospiro</p>
   <label style="margin:0">Taille</label>
   <select class="perfume-size">
-    <option value="50">50 ml — 100 DH</option>
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
     <option value="100">100 ml — 150 DH</option>
   </select>
-  <button class="btn" onclick="addCardToCart(this, 'Sospiro Il Padrino', {50:100,100:150})">Ajouter au panier</button>
+  <button class="btn" onclick="addCardToCart(this, 'Sospiro Il Padrino', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="immagination">
+  <div class="bottle">
+    <img src="p71-immagination.webp" alt="Immagination" loading="lazy">
+  </div>
+  <h3>Immagination</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Immagination', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="l-immensite">
+  <div class="bottle">
+    <img src="p72-l-immensite.webp" alt="L'immensité" loading="lazy">
+  </div>
+  <h3>L'immensité</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'L\'immensité', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="afternoon-swin">
+  <div class="bottle">
+    <img src="p73-afternoon-swin.webp" alt="Afternoon swin" loading="lazy">
+  </div>
+  <h3>Afternoon swin</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Afternoon swin', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="pacific-chill">
+  <div class="bottle">
+    <img src="p74-pacific-chill.webp" alt="Pacific chill" loading="lazy">
+  </div>
+  <h3>Pacific chill</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Pacific chill', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="les-sables-roses">
+  <div class="bottle">
+    <img src="p75-les-sables-roses.webp" alt="Les Sables roses" loading="lazy">
+  </div>
+  <h3>Les Sables roses</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Les Sables roses', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="on-the-beach">
+  <div class="bottle">
+    <img src="p76-on-the-beach.webp" alt="On the beach" loading="lazy">
+  </div>
+  <h3>On the beach</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'On the beach', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="meteore">
+  <div class="bottle">
+    <img src="p77-meteore.webp" alt="Meteore" loading="lazy">
+  </div>
+  <h3>Meteore</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Meteore', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="orage">
+  <div class="bottle">
+    <img src="p78-orage.webp" alt="Orage" loading="lazy">
+  </div>
+  <h3>Orage</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Orage', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="sur-la-route">
+  <div class="bottle">
+    <img src="p79-sur-la-route.webp" alt="Sur la route" loading="lazy">
+  </div>
+  <h3>Sur la route</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Sur la route', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="ombre-nomade">
+  <div class="bottle">
+    <img src="p80-ombre-nomade.webp" alt="Ombre nomade" loading="lazy">
+  </div>
+  <h3>Ombre nomade</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Ombre nomade', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="fantasmagory">
+  <div class="bottle">
+    <img src="p81-fantasmagory.webp" alt="Fantasmagory" loading="lazy">
+  </div>
+  <h3>Fantasmagory</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Fantasmagory', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="arabians-tonka">
+  <div class="bottle">
+    <img src="p82-arabians-tonka.webp" alt="Arabians tonka" loading="lazy">
+  </div>
+  <h3>Arabians tonka</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Arabians tonka', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="almaz-kajal">
+  <div class="bottle">
+    <img src="p83-almaz-kajal.webp" alt="Almaz kajal" loading="lazy">
+  </div>
+  <h3>Almaz kajal</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Almaz kajal', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="lamar-noir">
+  <div class="bottle">
+    <img src="p84-lamar-noir.webp" alt="Lamar noir" loading="lazy">
+  </div>
+  <h3>Lamar noir</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Lamar noir', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="lamar">
+  <div class="bottle">
+    <img src="p85-lamar.webp" alt="Lamar" loading="lazy">
+  </div>
+  <h3>Lamar</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Lamar', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="dahab">
+  <div class="bottle">
+    <img src="p86-dahab.webp" alt="Dahab" loading="lazy">
+  </div>
+  <h3>Dahab</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Dahab', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="oud-cadenza">
+  <div class="bottle">
+    <img src="p87-oud-cadenza.webp" alt="Oud cadenza" loading="lazy">
+  </div>
+  <h3>Oud cadenza</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Oud cadenza', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="tubereuse-australe">
+  <div class="bottle">
+    <img src="p88-tubereuse-australe.webp" alt="Tubereuse australe" loading="lazy">
+  </div>
+  <h3>Tubereuse australe</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Tubereuse australe', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="oud-maracuja">
+  <div class="bottle">
+    <img src="p89-oud-maracuja.webp" alt="Oud maracuja" loading="lazy">
+  </div>
+  <h3>Oud maracuja</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Oud maracuja', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="hibiscus-mahajad">
+  <div class="bottle">
+    <img src="p90-hibiscus-mahajad.webp" alt="Hibiscus mahajad" loading="lazy">
+  </div>
+  <h3>Hibiscus mahajad</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Hibiscus mahajad', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="cuir-infrarouge">
+  <div class="bottle">
+    <img src="p91-cuir-infrarouge.webp" alt="Cuir infrarouge" loading="lazy">
+  </div>
+  <h3>Cuir infrarouge</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Cuir infrarouge', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="santal-33">
+  <div class="bottle">
+    <img src="p92-santal-33.webp" alt="Santal 33" loading="lazy">
+  </div>
+  <h3>Santal 33</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Santal 33', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="the-matcha">
+  <div class="bottle">
+    <img src="p93-the-matcha.webp" alt="The matcha" loading="lazy">
+  </div>
+  <h3>The matcha</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'The matcha', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="another-13">
+  <div class="bottle">
+    <img src="p94-another-13.webp" alt="Another 13" loading="lazy">
+  </div>
+  <h3>Another 13</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Another 13', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="escapade-gourmande">
+  <div class="bottle">
+    <img src="p95-escapade-gourmande.webp" alt="Escapade gourmande" loading="lazy">
+  </div>
+  <h3>Escapade gourmande</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Escapade gourmande', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="oud-ispahane">
+  <div class="bottle">
+    <img src="p96-oud-ispahane.webp" alt="Oud ispahane" loading="lazy">
+  </div>
+  <h3>Oud ispahane</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Oud ispahane', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="bois-d-argent">
+  <div class="bottle">
+    <img src="p97-bois-d-argent.webp" alt="Bois d'argent" loading="lazy">
+  </div>
+  <h3>Bois d'argent</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Bois d\'argent', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="eden-roc">
+  <div class="bottle">
+    <img src="p98-eden-roc.webp" alt="Eden roc" loading="lazy">
+  </div>
+  <h3>Eden roc</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Eden roc', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="bois-talismane">
+  <div class="bottle">
+    <img src="p99-bois-talismane.webp" alt="Bois talismane" loading="lazy">
+  </div>
+  <h3>Bois talismane</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Bois talismane', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="gris-montaigne">
+  <div class="bottle">
+    <img src="p100-gris-montaigne.webp" alt="Gris montaigne" loading="lazy">
+  </div>
+  <h3>Gris montaigne</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Gris montaigne', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="rouge-traflagar-esprit-de-parfum">
+  <div class="bottle">
+    <img src="p101-rouge-traflagar-esprit-de-parfum.webp" alt="Rouge traflagar esprit de parfum" loading="lazy">
+  </div>
+  <h3>Rouge traflagar esprit de parfum</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Rouge traflagar esprit de parfum', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="amber-nuit-esprit-de-parfum">
+  <div class="bottle">
+    <img src="p102-amber-nuit-esprit-de-parfum.webp" alt="Amber nuit esprit de parfum" loading="lazy">
+  </div>
+  <h3>Amber nuit esprit de parfum</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Amber nuit esprit de parfum', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="gris-dior-esprot-de-parfum">
+  <div class="bottle">
+    <img src="p103-gris-dior-esprot-de-parfum.webp" alt="Gris dior esprot de parfum" loading="lazy">
+  </div>
+  <h3>Gris dior esprot de parfum</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Gris dior esprot de parfum', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="kirke">
+  <div class="bottle">
+    <img src="p104-kirke.webp" alt="Kirke" loading="lazy">
+  </div>
+  <h3>Kirke</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Kirke', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="blouse-ysl">
+  <div class="bottle">
+    <img src="p105-blouse-ysl.webp" alt="Blouse ysl" loading="lazy">
+  </div>
+  <h3>Blouse ysl</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Blouse ysl', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="babycat-ysl">
+  <div class="bottle">
+    <img src="p106-babycat-ysl.webp" alt="Babycat ysl" loading="lazy">
+  </div>
+  <h3>Babycat ysl</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Babycat ysl', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="supreme-bouquet">
+  <div class="bottle">
+    <img src="p107-supreme-bouquet.webp" alt="Supreme bouquet" loading="lazy">
+  </div>
+  <h3>Supreme bouquet</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Supreme bouquet', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="megamare">
+  <div class="bottle">
+    <img src="p108-megamare.webp" alt="Megamare" loading="lazy">
+  </div>
+  <h3>Megamare</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Megamare', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="terroni">
+  <div class="bottle">
+    <img src="p109-terroni.webp" alt="Terroni" loading="lazy">
+  </div>
+  <h3>Terroni</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Terroni', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="ciuom">
+  <div class="bottle">
+    <img src="p110-ciuom.webp" alt="Ciuom" loading="lazy">
+  </div>
+  <h3>Ciuom</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Ciuom', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="black-afgano">
+  <div class="bottle">
+    <img src="p111-black-afgano.webp" alt="Black afgano" loading="lazy">
+  </div>
+  <h3>Black afgano</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Black afgano', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="baraonda">
+  <div class="bottle">
+    <img src="p112-baraonda.webp" alt="Baraonda" loading="lazy">
+  </div>
+  <h3>Baraonda</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Baraonda', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="matsukita">
+  <div class="bottle">
+    <img src="p113-matsukita.webp" alt="Matsukita" loading="lazy">
+  </div>
+  <h3>Matsukita</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Matsukita', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="blonde-amber">
+  <div class="bottle">
+    <img src="p114-blonde-amber.webp" alt="Blonde amber" loading="lazy">
+  </div>
+  <h3>Blonde amber</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Blonde amber', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="x-men-clive-christian">
+  <div class="bottle">
+    <img src="p115-x-men-clive-christian.webp" alt="X men clive christian" loading="lazy">
+  </div>
+  <h3>X men clive christian</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'X men clive christian', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="tyger">
+  <div class="bottle">
+    <img src="p116-tyger.webp" alt="Tyger" loading="lazy">
+  </div>
+  <h3>Tyger</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Tyger', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="cuire-beluga">
+  <div class="bottle">
+    <img src="p117-cuire-beluga.webp" alt="Cuire beluga" loading="lazy">
+  </div>
+  <h3>Cuire beluga</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Cuire beluga', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="epices-exquises">
+  <div class="bottle">
+    <img src="p118-epices-exquises.webp" alt="Epices exquises" loading="lazy">
+  </div>
+  <h3>Epices exquises</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Epices exquises', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="santal-royal">
+  <div class="bottle">
+    <img src="p119-santal-royal.webp" alt="Santal royal" loading="lazy">
+  </div>
+  <h3>Santal royal</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Santal royal', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="outrenoir">
+  <div class="bottle">
+    <img src="p120-outrenoir.webp" alt="Outrenoir" loading="lazy">
+  </div>
+  <h3>Outrenoir</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Outrenoir', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="licius">
+  <div class="bottle">
+    <img src="p121-licius.webp" alt="Licius" loading="lazy">
+  </div>
+  <h3>Licius</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Licius', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="tropique">
+  <div class="bottle">
+    <img src="p122-tropique.webp" alt="Tropique" loading="lazy">
+  </div>
+  <h3>Tropique</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Tropique', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="cush-on-me">
+  <div class="bottle">
+    <img src="p123-cush-on-me.webp" alt="Cush on me" loading="lazy">
+  </div>
+  <h3>Cush on me</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Cush on me', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="chocolate-makes-me-happy">
+  <div class="bottle">
+    <img src="p124-chocolate-makes-me-happy.webp" alt="Chocolate makes me happy" loading="lazy">
+  </div>
+  <h3>Chocolate makes me happy</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Chocolate makes me happy', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="mashumaro">
+  <div class="bottle">
+    <img src="p125-mashumaro.webp" alt="Mashumaro" loading="lazy">
+  </div>
+  <h3>Mashumaro</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Mashumaro', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="the-tragedy-of-loard-george">
+  <div class="bottle">
+    <img src="p126-the-tragedy-of-loard-george.webp" alt="The tragedy of loard george" loading="lazy">
+  </div>
+  <h3>The tragedy of loard george</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'The tragedy of loard george', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="the-word-according-to-arthur">
+  <div class="bottle">
+    <img src="p127-the-word-according-to-arthur.webp" alt="The word according to arthur" loading="lazy">
+  </div>
+  <h3>The word according to arthur</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'The word according to arthur', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="halfeti">
+  <div class="bottle">
+    <img src="p128-halfeti.webp" alt="Halfeti" loading="lazy">
+  </div>
+  <h3>Halfeti</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Halfeti', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="sartorial">
+  <div class="bottle">
+    <img src="p129-sartorial.webp" alt="Sartorial" loading="lazy">
+  </div>
+  <h3>Sartorial</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Sartorial', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="highgrove-bouquet">
+  <div class="bottle">
+    <img src="p130-highgrove-bouquet.webp" alt="Highgrove bouquet" loading="lazy">
+  </div>
+  <h3>Highgrove bouquet</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Highgrove bouquet', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="musc-ravageur">
+  <div class="bottle">
+    <img src="p131-musc-ravageur.webp" alt="Musc ravageur" loading="lazy">
+  </div>
+  <h3>Musc ravageur</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Musc ravageur', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="outlands">
+  <div class="bottle">
+    <img src="p132-outlands.webp" alt="Outlands" loading="lazy">
+  </div>
+  <h3>Outlands</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Outlands', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="reflection">
+  <div class="bottle">
+    <img src="p133-reflection.webp" alt="Reflection" loading="lazy">
+  </div>
+  <h3>Reflection</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Reflection', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="interlude">
+  <div class="bottle">
+    <img src="p134-interlude.webp" alt="Interlude" loading="lazy">
+  </div>
+  <h3>Interlude</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Interlude', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="interlude-men">
+  <div class="bottle">
+    <img src="p135-interlude-men.webp" alt="Interlude men" loading="lazy">
+  </div>
+  <h3>Interlude men</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Interlude men', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="guidance">
+  <div class="bottle">
+    <img src="p136-guidance.webp" alt="Guidance" loading="lazy">
+  </div>
+  <h3>Guidance</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Guidance', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="guidance-46">
+  <div class="bottle">
+    <img src="p137-guidance-46.webp" alt="Guidance 46" loading="lazy">
+  </div>
+  <h3>Guidance 46</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Guidance 46', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="purpose">
+  <div class="bottle">
+    <img src="p138-purpose.webp" alt="Purpose" loading="lazy">
+  </div>
+  <h3>Purpose</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Purpose', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="purpose-50">
+  <div class="bottle">
+    <img src="p139-purpose-50.webp" alt="Purpose 50" loading="lazy">
+  </div>
+  <h3>Purpose 50</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Purpose 50', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="existence">
+  <div class="bottle">
+    <img src="p140-existence.webp" alt="Existence" loading="lazy">
+  </div>
+  <h3>Existence</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Existence', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="enclave">
+  <div class="bottle">
+    <img src="p141-enclave.webp" alt="Enclave" loading="lazy">
+  </div>
+  <h3>Enclave</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Enclave', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="royal-tobbaco">
+  <div class="bottle">
+    <img src="p142-royal-tobbaco.webp" alt="Royal tobbaco" loading="lazy">
+  </div>
+  <h3>Royal tobbaco</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Royal tobbaco', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="decision">
+  <div class="bottle">
+    <img src="p143-decision.webp" alt="Decision" loading="lazy">
+  </div>
+  <h3>Decision</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Decision', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="imperial-valley-gissah">
+  <div class="bottle">
+    <img src="p144-imperial-valley-gissah.webp" alt="Imperial valley gissah" loading="lazy">
+  </div>
+  <h3>Imperial valley gissah</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Imperial valley gissah', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="tango">
+  <div class="bottle">
+    <img src="p145-tango.webp" alt="Tango" loading="lazy">
+  </div>
+  <h3>Tango</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Tango', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="hacivat">
+  <div class="bottle">
+    <img src="p146-hacivat.webp" alt="Hacivat" loading="lazy">
+  </div>
+  <h3>Hacivat</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Hacivat', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="nefs">
+  <div class="bottle">
+    <img src="p147-nefs.webp" alt="Nefs" loading="lazy">
+  </div>
+  <h3>Nefs</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Nefs', {35:50,60:100,100:150})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="ani">
+  <div class="bottle">
+    <img src="p148-ani.webp" alt="Ani" loading="lazy">
+  </div>
+  <h3>Ani</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">35 ml — 50 DH</option>
+    <option value="60">60 ml — 100 DH</option>
+    <option value="100">100 ml — 150 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Ani', {35:50,60:100,100:150})">Ajouter au panier</button>
 </article>
 </div>
 </section>
-<p class="none" id="none" style="text-align:center;padding:0 5vw 60px">Aucun parfum trouvé. Essayez un autre nom.</p>
+
+<!-- PACKS -->
+<section class="sec" id="packs">
+<div class="sec-header">
+  <h2>PACKS</h2>
+</div>
+<div class="grid" id="grid-packs"></div>
+</section>
+
+<!-- FUN -->
+<section class="sec" id="fun">
+<div class="sec-header">
+  <h2>COLLECTION FUN</h2>
+</div>
+<div class="grid" id="grid-fun"></div>
+</section>
 </main>
 
 <footer>
@@ -1110,7 +2105,7 @@ footer{padding:48px 5vw;color:var(--muted);text-align:center;font-size:14px;bord
 <div class="row" style="font-size:20px"><span>Total</span><strong id="total">0 DH</strong></div>
 <form id="form" novalidate>
 <label for="nom">Nom</label><input class="f" id="nom" autocomplete="name" dir="auto">
-<label for="tel">Téléphone</label><input class="f" id="tel" type="tel" autocomplete="tel" inputmode="tel">
+<label for="tel">Téléphone</label><input class="f" id="tel" type="tel" autocomplete="tel" inputmode="tel" dir="auto">
 <label for="ville">Ville</label><input class="f" id="ville" autocomplete="address-level2" dir="auto">
 <div class="err" id="err" role="alert"></div>
 <button class="btn" type="submit" style="width:100%">Envoyer la commande sur WhatsApp</button>
@@ -1125,7 +2120,7 @@ var $ = function(id){return document.getElementById(id)};
 function enter(){ $("door").classList.add("open"); document.body.classList.remove("locked"); }
 $("door").onclick = enter;
 
-function show(on){ $("cartpanel").classList.toggle("on",on); $("shade").classList.toggle("on",on); $("cartpanel").setAttribute("aria-hidden", on ? "false" : "true"); }
+function show(on){ $("cartpanel").classList.toggle("on",on); $("shade").classList.toggle("on",on); }
 $("open").onclick=function(){show(true)}; $("close").onclick=function(){show(false)}; $("shade").onclick=function(){show(false)};
 
 function addCardToCart(btn, name, prices){
@@ -1170,24 +2165,17 @@ $("form").onsubmit=function(e){ e.preventDefault();
   window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(m), "_blank"); 
 };
 
-/* Recherche : filtre les cartes par nom dans toutes les sections */
-function normTxt(s){ return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+
 $("q").addEventListener("input", function(){
-  var q = normTxt(this.value.trim());
-  var total = 0;
-  document.querySelectorAll("section.sec").forEach(function(sec){
-    var visible = 0;
-    sec.querySelectorAll(".card").forEach(function(card){
-      var h3 = card.querySelector("h3");
-      var name = normTxt(card.getAttribute("data-name") || (h3 ? h3.textContent : ""));
-      var ok = !q || name.indexOf(q) !== -1;
-      card.style.display = ok ? "" : "none";
-      if(ok) visible++;
-    });
-    sec.style.display = (q && visible === 0) ? "none" : "";
-    total += visible;
+  var v = this.value.trim().toLowerCase();
+  var found = 0;
+  document.querySelectorAll(".card").forEach(function(c){
+    var t = (c.dataset.name + " " + c.querySelector("h3").textContent).toLowerCase();
+    var ok = !v || t.indexOf(v) !== -1;
+    c.style.display = ok ? "" : "none";
+    if(ok) found++;
   });
-  $("none").style.display = (q && total === 0) ? "block" : "none";
+  $("none").style.display = found ? "none" : "block";
 });
 
 render();
