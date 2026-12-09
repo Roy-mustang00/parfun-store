@@ -4813,7 +4813,41 @@ footer{padding:48px 5vw;color:var(--muted);text-align:center;font-size:14px;bord
 <div class="sec-header">
   <h2>PACKS</h2>
 </div>
-<div class="grid" id="grid-packs"></div>
+<div class="grid" id="grid-packs">
+<article class="card" data-name="pack-s">
+  <div class="bottle">
+    <img src="pack-s-35ml.webp" alt="Pack S — 5 parfums 35 ml" loading="lazy" style="max-height:150px;width:100%;object-fit:cover;border-radius:14px">
+  </div>
+  <h3>Pack S</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="35">5 × 35 ml — 200 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Pack S (5 parfums)', {35:200})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="pack-l">
+  <div class="bottle">
+    <img src="pack-l-60ml.webp" alt="Pack L — 5 parfums 60 ml" loading="lazy" style="max-height:150px;width:100%;object-fit:cover;border-radius:14px">
+  </div>
+  <h3>Pack L</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="60">5 × 60 ml — 300 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Pack L (5 parfums)', {60:300})">Ajouter au panier</button>
+</article>
+<article class="card" data-name="pack-xl">
+  <div class="bottle">
+    <img src="pack-xl-100ml.webp" alt="Pack XL — 5 parfums 100 ml" loading="lazy" style="max-height:150px;width:100%;object-fit:cover;border-radius:14px">
+  </div>
+  <h3>Pack XL</h3>
+  <label style="margin:0">Taille</label>
+  <select class="perfume-size">
+    <option value="100">5 × 100 ml — 400 DH</option>
+  </select>
+  <button class="btn" onclick="addCardToCart(this, 'Pack XL (5 parfums)', {100:400})">Ajouter au panier</button>
+</article>
+</div>
 </section>
 
 <!-- FUN -->
